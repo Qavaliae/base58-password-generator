@@ -25,7 +25,8 @@ class PasswordGenerator
             throw new \Exception("Number of bits must be a positive integer.");
         }
 
-        $randomBytes = openssl_random_pseudo_bytes($bits);
+        $randomBytes = random_bytes($bits);
+        
         return $this->base58Encoder->encode($randomBytes);
     }
 }
