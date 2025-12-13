@@ -22,11 +22,11 @@ class PasswordGenerator
     public function generate(int $bits): string
     {
         if ($bits <= 0) {
-            throw new \Exception("Number of bits must be a positive integer.");
+            throw new \Exception("Number of bits must be a positive integer");
         }
 
         $randomBytes = random_bytes($bits);
-        
+
         return $this->base58Encoder->encode($randomBytes);
     }
 }

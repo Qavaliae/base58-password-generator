@@ -38,6 +38,7 @@ final class PasswordGeneratorTest extends TestCase
     public function testGenerateWithZeroBitsThrows(): void
     {
         $this->expectException(\Exception::class);
+        $this->expectExceptionMessage("Number of bits must be a positive integer");
         $this->generator->generate(0);
     }
 }
