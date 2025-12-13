@@ -7,12 +7,12 @@ A simple command line script that will generate a Base58 encoded password.
 You can install this package globally with:
 
 ```bash
-composer global require 'stephenhill/base58-password-generator=~1'
+composer global require 'qavaliae/base58-password-generator'
 ```
 
 ## Usage
 
-If your Composer's bin directory is in your PATH, simply run:
+Provided your Composer's bin directory is in your PATH, simply run:
 
 ```bash
 $ newpassword
@@ -20,7 +20,7 @@ $ newpassword
 8SUjt9MnDCpJmaefFjpL86snG9TgWSzp2jA2YxAAc2bw
 ```
 
-By default, it will generate a 32bit password. You can specifiy the number of bits as a parameter:
+By default, it will generate a 32-bit password. You can specifiy the number of bits as a parameter:
 
 ```bash
 $ newpassword 128
